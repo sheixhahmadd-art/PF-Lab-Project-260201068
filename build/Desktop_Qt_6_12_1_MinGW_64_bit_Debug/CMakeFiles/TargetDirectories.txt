@@ -1,0 +1,9 @@
+D:/Semester_1/PF Lab/PF Project/game2/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/game.dir
+D:/Semester_1/PF Lab/PF Project/game2/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+D:/Semester_1/PF Lab/PF Project/game2/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+D:/Semester_1/PF Lab/PF Project/game2/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/list_install_components.dir
+D:/Semester_1/PF Lab/PF Project/game2/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/install.dir
+D:/Semester_1/PF Lab/PF Project/game2/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/install/local.dir
+D:/Semester_1/PF Lab/PF Project/game2/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/install/strip.dir
+D:/Semester_1/PF Lab/PF Project/game2/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/game_autogen_timestamp_deps.dir
+D:/Semester_1/PF Lab/PF Project/game2/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/game_autogen.dir

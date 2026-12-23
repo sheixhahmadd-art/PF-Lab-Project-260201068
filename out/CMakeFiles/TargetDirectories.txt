@@ -1,0 +1,9 @@
+D:/Semester_1/PF Lab/PF Project/game2/out/CMakeFiles/game.dir
+D:/Semester_1/PF Lab/PF Project/game2/out/CMakeFiles/edit_cache.dir
+D:/Semester_1/PF Lab/PF Project/game2/out/CMakeFiles/rebuild_cache.dir
+D:/Semester_1/PF Lab/PF Project/game2/out/CMakeFiles/list_install_components.dir
+D:/Semester_1/PF Lab/PF Project/game2/out/CMakeFiles/install.dir
+D:/Semester_1/PF Lab/PF Project/game2/out/CMakeFiles/install/local.dir
+D:/Semester_1/PF Lab/PF Project/game2/out/CMakeFiles/install/strip.dir
+D:/Semester_1/PF Lab/PF Project/game2/out/CMakeFiles/game_autogen_timestamp_deps.dir
+D:/Semester_1/PF Lab/PF Project/game2/out/CMakeFiles/game_autogen.dir
